@@ -1,0 +1,72 @@
+body {
+  font-family: "Noto Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  text-align: center;
+  padding: 0, auto;
+  background-color: #F0E491;
+}
+
+h1 {
+  color: #31694E;
+
+}
+
+h2 {
+  color: #658C58;
+}
+
+img {
+  border-radius: 10px;
+}
+
+ul {
+  list-style: none;
+  padding: 0%;
+}
+
+.card {
+  width: 60%;
+  height: auto;
+  margin : 70px auto;
+  padding: 5px;
+  border-radius: 30px;
+  box-shadow: 0px 4px 10px #000000;
+  background-color: #BBC863;
+}
+
+ul > li {
+  display: inline;
+}
+
+ul > li > a {
+  text-decoration: none;
+  font-size: 40px;
+  color: #000000;
+}
+
+#github_personnal_link {
+  text-decoration: none;
+  color: #000000;
+}
+
+@media (max-width: 960px) {
+  /* Pour un écran < 960px, cette classe CSS s'applique */
+  .container {
+    width: 700px;
+  }
+}
+
+@media (max-width: 720px) {
+  /* Pour un écran < 720px, cette classe CSS s'applique */
+  .container {
+    width: 500px;
+  }
+}
+
+@media (max-width: 540px) {
+  /* Pour un écran < 540px, cette classe CSS s'applique */
+  .container {
+    width: 300px;
+  }
+}
